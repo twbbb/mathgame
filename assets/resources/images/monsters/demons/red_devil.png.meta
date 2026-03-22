@@ -1,0 +1,134 @@
+{
+  "ver": "1.0.27",
+  "importer": "image",
+  "imported": true,
+  "uuid": "610f3365-f953-41e6-8230-2fb8adcbd0bd",
+  "files": [
+    ".json",
+    ".png"
+  ],
+  "subMetas": {
+    "f9941": {
+      "importer": "sprite-frame",
+      "uuid": "610f3365-f953-41e6-8230-2fb8adcbd0bd@f9941",
+      "displayName": "red_devil",
+      "id": "f9941",
+      "name": "spriteFrame",
+      "userData": {
+        "trimType": "auto",
+        "trimThreshold": 1,
+        "rotated": false,
+        "offsetX": -1,
+        "offsetY": -1,
+        "trimX": 0,
+        "trimY": 2,
+        "width": 52,
+        "height": 39,
+        "rawWidth": 54,
+        "rawHeight": 41,
+        "borderTop": 0,
+        "borderBottom": 0,
+        "borderLeft": 0,
+        "borderRight": 0,
+        "packable": true,
+        "pixelsToUnit": 100,
+        "pivotX": 0.5,
+        "pivotY": 0.5,
+        "meshType": 0,
+        "vertices": {
+          "rawPosition": [
+            -26,
+            -19.5,
+            0,
+            26,
+            -19.5,
+            0,
+            -26,
+            19.5,
+            0,
+            26,
+            19.5,
+            0
+          ],
+          "indexes": [
+            0,
+            1,
+            2,
+            2,
+            1,
+            3
+          ],
+          "uv": [
+            0,
+            39,
+            52,
+            39,
+            0,
+            0,
+            52,
+            0
+          ],
+          "nuv": [
+            0,
+            0,
+            0.9629629629629629,
+            0,
+            0,
+            0.9512195121951219,
+            0.9629629629629629,
+            0.9512195121951219
+          ],
+          "minPos": [
+            -26,
+            -19.5,
+            0
+          ],
+          "maxPos": [
+            26,
+            19.5,
+            0
+          ]
+        },
+        "isUuid": true,
+        "imageUuidOrDatabaseUri": "610f3365-f953-41e6-8230-2fb8adcbd0bd@6c48a",
+        "atlasUuid": ""
+      },
+      "ver": "1.0.12",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "6c48a": {
+      "importer": "texture",
+      "uuid": "610f3365-f953-41e6-8230-2fb8adcbd0bd@6c48a",
+      "displayName": "red_devil",
+      "id": "6c48a",
+      "name": "texture",
+      "userData": {
+        "wrapModeS": "repeat",
+        "wrapModeT": "repeat",
+        "minfilter": "linear",
+        "magfilter": "linear",
+        "mipfilter": "none",
+        "anisotropy": 0,
+        "isUuid": true,
+        "imageUuidOrDatabaseUri": "610f3365-f953-41e6-8230-2fb8adcbd0bd",
+        "visible": false
+      },
+      "ver": "1.0.22",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "type": "sprite-frame",
+    "fixAlphaTransparencyArtifacts": false,
+    "hasAlpha": true,
+    "redirect": "610f3365-f953-41e6-8230-2fb8adcbd0bd@6c48a"
+  }
+}
